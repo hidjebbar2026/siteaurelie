@@ -22,11 +22,11 @@
 	<h1>Nos Créations</h1>
 </header>
 <div class="filters">
-	<button onclick="filterProducts('all')">Tous</button>
-	<button onclick="filterProducts('collier')">Colliers</button>
-	<button onclick="filterProducts('bracelet')">Bracelets</button>
-	<button onclick="filterProducts('bague')">Bagues</button>
-	<button onclick="filterProducts('boucle')">Boucles</button>
+	<button>Tous</button>
+	<button>Colliers</button>
+	<button>Bracelets</button>
+	<button>Bagues</button>
+	<button>Boucles</button>
 </div>
 <section class="produits">
 
@@ -80,18 +80,6 @@ function filterProducts(category) {
 			card.style.display = 'none';
 		}
 	});
-}
-
-function openCard(card) {
-	document.getElementById("modal").style.display = "flex";
-
-	document.getElementById("modal-img").src = card.querySelector("img").src;
-	document.getElementById("modal-title").innerText = card.querySelector("h3").innerText;
-	document.getElementById("modal-text").innerText = card.querySelector("p").innerText;
-}
-
-function closeCard() {
-	document.getElementById("modal").style.display = "none";
 }
 </script>
 
